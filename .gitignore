@@ -1,0 +1,48 @@
+# ==========================================
+# 1. DATOS Y POSTGRESQL
+# ==========================================
+data/
+*.csv
+*.tsv
+*.xlsx
+*.parquet
+*.json
+*.dump
+*.sql.gz
+*.sqlite
+*.db
+
+# ==========================================
+# 2. C++ (Binarios y compilación)
+# ==========================================
+cpp/build/
+build/
+bin/
+*.o
+*.obj
+*.out
+*.so
+*.dll
+*.dylib
+*.exe
+
+# ==========================================
+# 3. PYTHON (Entornos y caché)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ==========================================
+# 4. SEGURIDAD Y SISTEMA (Credenciales y OS)
+# ==========================================
+.env
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
